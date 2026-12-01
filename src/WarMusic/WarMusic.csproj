@@ -17,7 +17,7 @@
     <AssemblyName>WarMusic</AssemblyName>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="NAudio" Version="2.4.0" />
+    <PackageReference Include="NAudio" Version="3.3.0" />
   </ItemGroup>
   <ItemGroup>
     <Using Remove="System.Windows.Forms" />
